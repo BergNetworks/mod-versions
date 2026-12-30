@@ -1,0 +1,6 @@
+# ATM10 client mods. The installer reads this list each time a player runs it.
+# Add a mod: put its direct .jar link from Modrinth or CurseForge on its own line.
+# Update a mod: replace its link. The installer moves the old version out of the mods folder.
+# Take a mod away: replace its link with a line like: remove file-name.jar
+https://mediafilez.forgecdn.net/files/8934/630/radiocraft-2.0.0-mc1.21.1-neoforge.jar
+https://cdn.modrinth.com/data/NCBCzeM7/versions/dnT3Gnyj/stacksizetweaks-neoforge-0.3.4%2B1.21.jar
