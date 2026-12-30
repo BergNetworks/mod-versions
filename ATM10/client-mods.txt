@@ -1,0 +1,9 @@
+# ATM10 client mods. The installer reads this list each time a player runs it.
+# Add a mod: put its direct .jar link from Modrinth or CurseForge on its own line.
+# Update a mod: replace its link. The installer moves the old version out of the mods folder.
+# Take a mod away: replace its link with a line like: remove file-name.jar
+https://mediafilez.forgecdn.net/files/8934/630/radiocraft-2.0.0-mc1.21.1-neoforge.jar
+https://cdn.modrinth.com/data/NCBCzeM7/versions/dnT3Gnyj/stacksizetweaks-neoforge-0.3.4%2B1.21.jar
+https://cdn.modrinth.com/data/k68glP2e/versions/QpFRQTSU/automodpack-mc1.21.1-neoforge-4.0.7.jar
+https://cdn.modrinth.com/data/e0M1UDsY/versions/KbNtpjar/collective-1.21.1-9.8.jar
+https://cdn.modrinth.com/data/JrvR9OHr/versions/MozdqFHY/doubledoors-1.21.1-7.6.jar
